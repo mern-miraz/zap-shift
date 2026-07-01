@@ -1,0 +1,16 @@
+export const BREADCRUMB_MAP = {
+  "/dashboard": "Home",
+  "/dashboard/my-parcels": "My Parcels",
+  "/dashboard/payment-history": "Payment History",
+  "/dashboard/send-parcel": "Send Parcel",
+  "/dashboard/pending-riders": "Pending Riders",
+  "/dashboard/active-riders": "Active Riders",
+  "/dashboard/block-riders": "Block Riders",
+  "/dashboard/make-admin": "Make Admin",
+  "/dashboard/notifications": "Notifications",
+  "/dashboard/assign-rider": "Assign Rider",
+  "/dashboard/pending-deliveries": "Pending Deliveries",
+  "/dashboard/completed-deliveries": "Completed Deliveries",
+  "/dashboard/my-deliveries": "My Deliveries",
+  "/dashboard/my-earnings": "My Earnings",
+};

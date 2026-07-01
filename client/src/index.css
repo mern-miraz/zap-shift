@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+@plugin "daisyui" {
+  themes:
+    light --default,
+    dark;
+}
+
+@plugin "daisyui/theme" {
+  name: "zapshift";
+  default: true;
+
+  --color-base-content: #303030;
+}
+
+@theme {
+  --color-heading: #03373d;
+  --color-body: #606060;
+  --color-muted: #dadada;
+  --color-accent: #caeb66;
+  --color-button-content: #1f1f1f;
+
+  --text-head: 40px;
+  --text-subheading: 32px;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Urbanist", sans-serif;
+  background-color: #eaeced;
+}
+
+.swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+/* default slide */
+.review-card {
+  opacity: 0.4;
+  transform: scale(0.9);
+  filter: blur(2px);
+  transition: all 0.4s ease;
+}
+
+/* active center slide */
+.swiper-slide-active .review-card {
+  opacity: 1;
+  transform: scale(1.05);
+  filter: blur(0px);
+}
+
+/* pagination dots */
+.swiper-pagination-bullet {
+  background: #94c6cb !important;
+  width: 8px;
+  height: 8px;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #03373d !important;
+}
